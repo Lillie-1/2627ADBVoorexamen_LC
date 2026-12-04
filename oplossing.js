@@ -24,11 +24,33 @@ for(i=0; i<getal.length; i++){
 //  Als resultaat zie je de hoeveelste worp het is, en de waarde van de worp.
 //  Op het einde print je het aantal oneven getallen. ( /4)
 // Math.floor(Math.random() * 6) + 1;
-let oneven = 0;
-let worp = Math.floor(Math.random() * 6) + 1;
 
 for(i=0; i<=10; i++) {
-    if(worp<0){
-        console.log(`worp ${oneven++}: ${worp}`);        
+let worp = Math.floor(Math.random() * 6) + 1;
+    if(worp %2 == 0){
+        console.log(`even worp ${i}: ${worp}`);
+    } else {
+        console.log(`oneven worp ${i}: ${worp}`);               
     }
+}
+
+//Karel beschikt over 240 euro. Hij wil een aantal zaken kopen.[120, 10,16,70,100,20,17] 
+// ["rolschaatsen", "zak snoep","party-gadgets","koptelefoon","draadloze speaker","micro","1 pizza"]
+//  In de array vind je de prijzen van elk item, in de andere array de producten die hij wil kopen.
+//  als je van links naar rechts aankoopt, wat kan hij dan allemaal kopen.
+//  (TIP: als je op een punt komt dat het ene te duur is, 
+// kan je mogelijks nog het volgende aankopen) ( /6) 
+// output: toon alles wat hij heeft kunnen kopen (de prijs + product), 
+// toon vervolgens wat hij niet heeft kunnen kopen.
+let budget = 240;
+const prijzen = [120, 10,16,70,100,20,17];
+const producten = ["rolschaatsen", "zak snoep","party-gadgets","koptelefoon","draadloze speaker","micro","1 pizza"];
+
+for(i=0; i<prijzen.length; i++){
+    if(budget>prijzen[i]){
+        budget -= prijzen[i];
+        console.log(`${prijzen[i]} euro voor ${producten[i]} en ik heb nog ${budget} over`);        
+    } else {
+        console.log(`Dit heb ik niet kunnen kopen: ${prijzen[i]} euro voor ${producten[i]}`);       
+    }   
 }
