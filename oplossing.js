@@ -25,9 +25,10 @@ for(i=0; i<getal.length; i++){
 //  Op het einde print je het aantal oneven getallen. ( /4)
 // Math.floor(Math.random() * 6) + 1;
 
-for(i=0; i<=10; i++) {
+for(i=1; i<=10; i++) {
 let worp = Math.floor(Math.random() * 6) + 1;
     if(worp %2 == 0){
+
         console.log(`even worp ${i}: ${worp}`);
     } else {
         console.log(`oneven worp ${i}: ${worp}`);               
